@@ -1,97 +1,191 @@
+
 <!-- FILE: SYSTEM_ROOT/USERS/IJ03L/PROFILE.MD -->
 <!-- SECURITY LEVEL: ENCRYPTED -->
 <!-- RENDER MODE: HOLOGRAPHIC -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&weight=500&size=26&duration=2000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=SYSTEM+BOOT+SEQUENCE_INITIATED...;LOADING+PROFILE:+ij03l;IDENTITY:+FOUNDER+%7C+ENGINEER+%7C+ROBOTICS;ACCESSING+SECURE+ARCHIVES..." alt="BOOT_SEQ" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=26&duration=2000&pause=1000&color=39FF14&center=true&vCenter=true&width=700&lines=SYSTEM+BOOT+SEQUENCE_INITIATED...;LOADING+PROFILE:+ij03l;FOUNDER+%7C+ENGINEER+%7C+ROBOTICS;ACCESSING+MISSION_CONTROL..." />
 </div>
 
-<br />
+---
 
-<table border="0" width="100%">
-    <tr>
-        <td valign="top" width="60%">
-            <h3>// IDENTITY_MATRIX</h3>
-            <pre>
+## 🧠 IDENTITY_MATRIX
+
+```yaml
 USER_ID    : ij03l
-CLASS      : [Founder, Engineer, Robotics_Expert]
-ORIGIN     : root
-STACK      : [MERN, Cloud, DevSecOps, SysAdmin]
-LOCATION   : /// CLASSIFIED ///
-STATUS     : ONLINE
-            </pre>
-            <br />
-            <h3>// ACTIVE_MISSIONS</h3>
-            <blockquote>
-            <b>> PROJECT: EXHIBOT </b><br>
-            // STATUS: BUILDING<br>
-            // TARGET: Robotics enthusiast<br>
-            // LINK: <a href="https://craly.app/u/exhibotng">SECURE_CHANNEL</a>
-            </blockquote>
-             <blockquote>
-            <b>> PROJECT: CRALY </b><br>
-            // STATUS: DEPLOYED<br>
-            // DESC: "The Creators Operating system"
-            </blockquote>
-        </td>
-        <td valign="top" width="40%">
-             <h3>// SYSTEM_TELEMETRY</h3>
-             <img src="https://github-readme-stats.vercel.app/api?username=ij03l&show_icons=true&theme=transparent&hide_border=true&title_color=39FF14&text_color=CCCCCC&icon_color=39FF14" alt="Stats" />
-             <br />
-             <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ij03l&theme=transparent&layout=compact&hide_border=true&title_color=39FF14&text_color=CCCCCC" alt="Langs" />
-        </td>
-    </tr>
-</table>
+CLASS      : Founder | Engineer | Robotics_Expert
+STACK      : MERN | Cloud | DevSecOps | Systems
+STATUS     : ● ONLINE
+ACCESS     : GRANTED
+````
 
-<br />
+---
 
-<details>
-<summary><b>[ CLICK_TO_DECRYPT_BIO_DATA ]</b></summary>
-<br />
-<pre>
-> DECRYPTING.................... [OK]
-
-"Fun fact: Product of Curiousity."
-"Interest_Vector: [Robotics, Tech, Security, AI, Web3, Metaverse, Photography]"
-"Objective: See and applaud tech advancements and anyway i can help."
-
-> CONTACT_PROTOCOLS:
-  [MAIL] :: joel@exhibot.ng
-</pre>
-</details>
-
-<br />
-<br />
+## 🚀 ACTIVE_MISSIONS
 
 <div align="center">
-<h3>// SECURITY_CLEARANCE_BADGES</h3>
+
 <table>
-  <tr>
-    <td align="center"><img src="https://images.credly.com/size/110x110/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/CyberEssentials.png" width="50" /><br>CYBER_ESSENTIALS</td>
-    <td align="center"><img src="https://images.credly.com/size/110x110/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="50" /><br>ENDPOINT_SEC</td>
-    <td align="center"><img src="https://images.credly.com/size/110x110/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" width="50" /><br>NET_DEFENSE</td>
-  </tr>
+<tr>
+
+<td width="50%">
+<a href="https://craly.app/u/exhibotng">
+
+### 🔴 REDACTED
+
+`STATUS: BUILDING`
+
+> Robotics-focused system for enthusiasts
+> Secure channel access node
+
+`[ROBOTICS] [HARDWARE]`
+
+</a>
+</td>
+
+<td width="50%">
+<a href="https://craly.app">
+
+### 🟢 CRALY
+
+`STATUS: LIVE`
+
+> The Creators Operating System
+
+`[PLATFORM] [CREATORS]`
+
+🔗 Profile → [https://craly.app/u/ij03l](https://craly.app/u/ij03l)
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+<a href="https://jence.xyz">
+
+### 🟣 JENCE
+
+`STATUS: ACTIVE`
+
+> Community + publications + launchpad
+> for hardware & robotics builders
+
+`[COMMUNITY] [ROBOTICS]`
+
+</a>
+</td>
+
+<td width="50%">
+<a href="https://fluffypoly.xyz">
+
+### 🟡 FLUFFYPOLY
+
+`STATUS: BUILDING`
+
+> AI-powered prediction markets
+> Deploy your own trading systems
+
+`[AI] [TRADING] [WEB3]`
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+<a href="https://crixen.xyz">
+
+### 🔵 CRIXEN
+
+`STATUS: EXPERIMENTAL`
+
+> Cofounder on everything social
+> 🏆 Hackathon Winner
+
+`[SOCIAL] [AI]`
+
+</a>
+</td>
+
+<td width="50%">
+<!-- EMPTY SLOT FOR FUTURE -->
+### ⚫ UNKNOWN_NODE  
+`STATUS: ???`
+
+> Awaiting deployment...
+
+</td>
+
+</tr>
 </table>
+
 </div>
 
-<br />
+---
+
+## 📡 SYSTEM_TELEMETRY
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ij03l&show_icons=true&theme=transparent&hide_border=true&title_color=39FF14&text_color=CCCCCC&icon_color=39FF14" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ij03l&layout=compact&theme=transparent&hide_border=true&title_color=39FF14&text_color=CCCCCC" />
+
+</div>
+
+---
+
+## 🧬 BIO_DATA (ENCRYPTED)
+
+<details>
+<summary><b>▶ DECRYPT</b></summary>
+
+```txt
+Fun fact: Product of curiosity.
+
+Interest_Vector:
+[ Robotics | AI | Security | Web3 | Systems | Photography ]
+
+Objective:
+Observe. Build. Contribute to meaningful tech.
+```
+
+</details>
+
+---
+
+## 🛡 SECURITY_BADGES
+
+<div align="center">
+
+|                                                                                                                                |                                                                                                                                 |                                                                                                                                         |
+| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="https://images.credly.com/size/110x110/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/CyberEssentials.png" width="50"/> | <img src="https://images.credly.com/size/110x110/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="50"/> | <img src="https://images.credly.com/size/110x110/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" width="50"/> |
+| CYBER                                                                                                                          | ENDPOINT                                                                                                                        | NETWORK                                                                                                                                 |
+
+</div>
+
+---
+
+## ⚡ UPLINK
 
 ```cpp
 void execute_uplink() {
-    // ESTABLISHING CONNECTION TO MAIN PROFILE
-    // BYPASSING FIREWALLS...
-    // ROUTING TRAFFIC...
-    
     Target destination = "craly.app/u/ij03l";
     System::connect(destination);
 }
 ```
 
 <div align="center">
-  <h2>
-    <a href="https://craly.app/u/ij03l" style="text-decoration:none;">
-      [ 🟢 INITIATE UPLINK SEQUENCE 🟢 ]
-    </a>
-  </h2>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=39FF14&height=60&section=footer&text=" width="100%" />
+
+### [ 🟢 INITIATE UPLINK ](https://craly.app/u/ij03l)
+
 </div>
+
+---
+
