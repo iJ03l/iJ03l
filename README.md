@@ -1,10 +1,9 @@
-
 <!-- FILE: SYSTEM_ROOT/USERS/IJ03L/PROFILE.MD -->
 <!-- SECURITY LEVEL: ENCRYPTED -->
 <!-- RENDER MODE: HOLOGRAPHIC -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=26&duration=2000&pause=1000&color=39FF14&center=true&vCenter=true&width=700&lines=SYSTEM+BOOT+SEQUENCE_INITIATED...;LOADING+PROFILE:+ij03l;FOUNDER+%7C+ENGINEER+%7C+ROBOTICS;ACCESSING+MISSION_CONTROL..." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=26&duration=2000&pause=1000&color=39FF14&center=true&vCenter=true&width=900&lines=SYSTEM+BOOT+SEQUENCE_INITIATED...;LOADING+PROFILE:+ij03l;FOUNDER+%40+UPRAIL+%7C+SECURITY+RESEARCHER+%7C+ROBOTICS;ACCESSING+MISSION_CONTROL..." />
 </div>
 
 ---
@@ -13,11 +12,11 @@
 
 ```yaml
 USER_ID    : ij03l
-CLASS      : Founder | Engineer | Robotics_Expert
+CLASS      : Founder | Engineer | Security_Researcher | Robotics_Expert
 STACK      : MERN | Cloud | DevSecOps | Systems
 STATUS     : ● ONLINE
 ACCESS     : GRANTED
-````
+```
 
 ---
 
@@ -25,102 +24,26 @@ ACCESS     : GRANTED
 
 <div align="center">
 
-<table>
+<table width="100%">
 <tr>
+<td align="center">
 
-<td width="50%">
-<a href="https://craly.app/u/exhibotng">
-
-### 🔴 REDACTED
-
-`STATUS: BUILDING`
-
-> Robotics-focused system for enthusiasts
-> Secure channel access node
-
-`[ROBOTICS] [HARDWARE]`
-
-</a>
-</td>
-
-<td width="50%">
-<a href="https://craly.app">
-
-### 🟢 CRALY
+### 🟢 UPRAIL
 
 `STATUS: LIVE`
 
-> The Creators Operating System
+> Identity-based payments for everyone.<br>
+> Private payments to any email or X handle.<br>
+> Face ID / passkey on every transaction. No wallets, gas, or chain-picking.<br>
+> Bank top-up and cash-out: NGN, GBP, EUR, CAD.<br>
+> 35+ chains routed through NEAR Intents.<br>
+> Uprail Agent Pocket: a capped spending pocket for AI agents via MCP, x402, and MPP.
 
-`[PLATFORM] [CREATORS]`
+`[PAYMENTS] [IDENTITY] [AI AGENTS] [NEAR]`
 
-🔗 Profile → [https://craly.app/u/ij03l](https://craly.app/u/ij03l)
-
-</a>
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-<a href="https://jence.xyz">
-
-### 🟣 JENCE
-
-`STATUS: ACTIVE`
-
-> Community + publications + launchpad
-> for hardware & robotics builders
-
-`[COMMUNITY] [ROBOTICS]`
-
-</a>
-</td>
-
-<td width="50%">
-<a href="https://fluffypoly.xyz">
-
-### 🟡 FLUFFYPOLY
-
-`STATUS: BUILDING`
-
-> AI-powered prediction markets
-> Deploy your own trading systems
-
-`[AI] [TRADING] [WEB3]`
-
-</a>
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-<a href="https://crixen.xyz">
-
-### 🔵 CRIXEN
-
-`STATUS: EXPERIMENTAL`
-
-> Cofounder on everything social
-> 🏆 Hackathon Winner
-
-`[SOCIAL] [AI]`
-
-</a>
-</td>
-
-<td width="50%">
-<!-- EMPTY SLOT FOR FUTURE -->
-### ⚫ UNKNOWN_NODE  
-`STATUS: ???`
-
-> Awaiting deployment...
+🔗 [uprail.world](https://uprail.world) · X [@uprailworld](https://x.com/uprailworld)
 
 </td>
-
 </tr>
 </table>
 
@@ -128,13 +51,36 @@ ACCESS     : GRANTED
 
 ---
 
+## 🗄 ARCHIVED_NODES
+
+`PAST_PROJECTS`
+
+- **EXHIBOT** · [craly.app/u/exhibotng](https://craly.app/u/exhibotng) — robotics company · lead
+- **CRALY** · [craly.app](https://craly.app) — the creators operating system
+- **JENCE** · [jence.xyz](https://jence.xyz) — community + publications + launchpad for hardware & robotics builders
+- **FLUFFYPOLY** · [fluffypoly.xyz](https://fluffypoly.xyz) — AI-powered prediction markets
+- **CRIXEN** · [crixen.xyz](https://crixen.xyz) — cofounder on everything social · hackathon winner
+
+---
+
 ## 📡 SYSTEM_TELEMETRY
+
+<!--
+  TELEMETRY_NOTE: github-readme-stats.vercel.app is frequently rate-limited
+  and has been paused (503). These cards use the maintained drop-in fork
+  with the same transparent theme and #39FF14 colors.
+  Self-host: deploy https://github.com/anuraghazra/github-readme-stats
+  (or the stats-extended fork) and replace the host below, or generate
+  static SVGs with readme-tools/github-readme-stats-action.
+-->
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ij03l&show_icons=true&theme=transparent&hide_border=true&title_color=39FF14&text_color=CCCCCC&icon_color=39FF14&count_private=true&include_all_commits=true&cache_seconds=1800" />
+<img src="https://github-stats-extended.vercel.app/api?username=ij03l&show_icons=true&theme=transparent&hide_border=true&title_color=39FF14&text_color=CCCCCC&icon_color=39FF14&count_private=true&include_all_commits=true&cache_seconds=1800" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ij03l&layout=compact&theme=transparent&hide_border=true&title_color=39FF14&text_color=CCCCCC&count_private=true" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ij03l&layout=compact&theme=transparent&hide_border=true&title_color=39FF14&text_color=CCCCCC&count_private=true" />
+
+<code>STATS_UPLINK: github-stats-extended · public github-readme-stats.vercel.app rate-limits · self-host anuraghazra/github-readme-stats</code>
 
 </div>
 
@@ -161,6 +107,11 @@ Observe. Build. Contribute to meaningful tech.
 
 ## 🛡 SECURITY_BADGES
 
+```txt
+FINDINGS : Reported security bugs in Google, TikTok, and Arm Trusted Firmware
+SCOPE    : Hardware and software security
+```
+
 <div align="center">
 
 |                                                                                                                                |                                                                                                                                 |                                                                                                                                         |
@@ -176,16 +127,15 @@ Observe. Build. Contribute to meaningful tech.
 
 ```cpp
 void execute_uplink() {
-    Target destination = "craly.app/u/ij03l";
+    Target destination = "uprail.world";
     System::connect(destination);
 }
 ```
 
 <div align="center">
 
-### [ 🟢 INITIATE UPLINK ](https://craly.app/u/ij03l)
+### [ 🟢 INITIATE UPLINK ](https://uprail.world)
 
 </div>
 
 ---
-
